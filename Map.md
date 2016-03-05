@@ -1,5 +1,10 @@
 ## Map
-* Grid, spiral out
+* Start with a grid (such as graph paper)
+* Select a point in the center.
+* You may want to lightly mark a spiral on the page
+  * Start at the center point
+  * Move to ward the top of the page on space
+  * Spiral around the center point
 * Start w/Major
 * Roll d6
   * 3-4: minor star
