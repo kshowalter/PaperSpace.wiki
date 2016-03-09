@@ -13,35 +13,38 @@
 | **Social**      | Steward  | Diplomat |
 | **Engineering** | Engineer | Captain  |
 
+## Life
 
-## Ship bonus, saves
-* Maneuverability: Pilot
-* Attack strength: Soldier
-* Morale: Steward
-* Performance & repair: Engineer
-* Negotiation: Diplomat
-* Reputation: Captain
+Life points for median human: 10
+Exercise can increase that number.
 
-## Improvement
+When your LP drops below 4, you can take permanent damage.
+You permanently loose 1 LP if during healing:
 
-#### Experience points
+    3d6 < ( 4 - LP ) * 2 + 10
+
+## Rank and Title
+
+| Skill Points | Rank | Title      | Bonus |
+|--------------|------|------------|-------|
+| 0            | -    | Apprentice | 0     |
+| 10           | I    | Journeyman | 1     |
+| 40           | II   | Able       | 2     |
+| 100          | III  | Seasoned   | 3     |
+| 220          | IV   | Proficient | 4     |
+| 460          | V    | Expert     | 5     |
+| 1000         | VI   | Master     | 6     |
+
+Skill points are earned in a particular skill type. Skill points are earned from experience and training.
+
+### Experience
 
 You just had an uneventful fold, delivered the cargo, and got paid, just like last time. What did you learn?
 
 Your fold calculation was off, you arrive in system to close to the gravity well, damaging your ship. Three pirates are waiting for you (or your cargo), and move to intercept. You successfully evade the first two, but the last one closes to weapons range. During the battle you take damage, but manage to destroy the pirate ship. You arrive at the system, and manage to negotiate for a larger payment on the delivery of the cargo. Did you learn anything from this trip? Why did things go so badly? What could you have done better?
 
-Success is good for maintaining skills, but failure is the best way to learn. Not to say failure is the only way to learn. Study and Training can slowly increase your skill level. Unskilled and Novice crew also gain experience from successful actions.
-
-| Experience | Rank | Title      |
-|------------|------|------------|
-| 0          | 0    | Unskilled  |
-| 10         | I    | Novice     |
-| 40         | II   | Skilled    |
-| 100        | III  | Seasoned   |
-| 220        | IV   | Proficient |
-| 460        | V    | Expert     |
-| 1000       | VI   | Master     |
-
+Success is good for maintaining skills, but failure is the best way to learn. Not to say failure is the only way to learn. Study and Training can slowly increase your skill level. Unskilled and Novice crew also gain
+experience from successful actions.
 
 | Action      | Pilot | Soldier | Steward | Engineer | Diplomat | Captain |
 |-------------|-------|---------|---------|----------|----------|---------|
@@ -50,3 +53,38 @@ Success is good for maintaining skills, but failure is the best way to learn. No
 | Combat      |       | 2       |         |          |          |         |
 | Negotiation |       |         |         |          | 2        |         |
 | Evade       | 2     |         |         |          |          |         |
+
+### Down time
+Each week, each crew member can choose one of the following:
+* Training
+* Exercise
+* Rest and Recreation
+
+#### Training
+You can gain 1 Skill Point per week in one skill.
+
+#### Exercise
+You gain 1 Physical Point per week of exercise.
+
+| Exercise Point | LP Bonus |
+|----------------|----------|
+| 0              | 0        |
+| 10             | 1        |
+| 40             | 2        |
+| 100            | 3        |
+| 220            | 4        |
+| 460            | 5        |
+| 1000           | 6        |
+
+Note: Combat training also counts as exercise.
+
+#### Rest and Recreation
+This can be used to increase morale, or recover from mental stress. This also increases LP by 2/week.
+
+## Ship bonus, saves
+* Maneuverability: Pilot
+* Attack strength: Soldier
+* Morale: Steward
+* Performance & repair: Engineer
+* Negotiation: Diplomat
+* Reputation: Captain
