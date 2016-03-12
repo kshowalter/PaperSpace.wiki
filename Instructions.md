@@ -36,27 +36,6 @@ Crew experience: This determines how well the crew works together. Completed job
 
 Crew value = (+/-) crew skill + crew experience
 
-## Jobs
-
-Each job comes from a randomly drawn pair of cards (one red, one black). One card is the destination (see map section), one card is determines the difficulty.
-
-| Card | Difficulty |
-|------|------------|
-| 2    | 1          |
-| 3    | 1          |
-| 4    | 2          |
-| 5    | 2          |
-| 6    | 3          |
-| 7    | 3          |
-| 8    | 4          |
-| 9    | 4          |
-| 10   | 5          |
-| J    | 5          |
-| K    | 5          |
-| Q    | 5          |
-| A    | 6          |
-
-Job payment is: difficulty * distance * 1k. Jobs in the same system are treated as if they have a distance of 1 (???).
 
 ## Travel
 
@@ -73,4 +52,4 @@ After traveling (fold or in system move), there is a chance that someone is wati
 When starting an encounter as the traveler, you are surprised and must fight or run.
 
 * To escape
-  * 3d6 + crew > 
+  * 3d6 + crew >
