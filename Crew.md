@@ -21,7 +21,7 @@ Exercise can increase that number.
 When your LP drops below 4, you can take permanent damage.
 You permanently loose 1 LP if during healing:
 
-    3d6 < ( 4 - LP ) * 2 + 10
+    3d6 < ( 4 - lowest_LP ) * 2 + 10
 
 ## Rank and Title
 
@@ -88,3 +88,27 @@ This can be used to increase morale, or recover from mental stress. This also in
 * Performance & repair: Engineer
 * Negotiation: Diplomat
 * Reputation: Captain
+
+## Morale
+A successful job raises morale 1 point.
+A failed job lowers morale 1 point.
+A crew death lowers morale by 6 points.
+
+| Morale | Bonus |
+|-------|-------|
+| -30   | -3    |
+| -20   | -2    |
+| -10   | -1    |
+| 0     | 0     |
+| 10    | 1     |
+| 100   | 2     |
+
+# Alignment
+
+Moral to Immoral, and Lawful to Chaotic.
+
+|                |               |                 |
+|----------------|---------------|-----------------|
+| Lawful Moral   | Neutral Moral | Chaotic Moral   |
+| Lawful Neutral | True Neutral  | Chaotic Neutral |
+| Lawful Immoral | True Immoral  | Chaotic Immoral |
